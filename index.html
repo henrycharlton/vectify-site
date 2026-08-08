@@ -5,109 +5,162 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Vectify</title>
-
   <meta
     name="description"
-    content="Vectify — professional surveying and floorplan tools for your mobile device."
+    content="Vectify is a mobile surveying and drawing application for creating, measuring and exporting floor plans."
   >
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: #f7f7f5;
-      color: #1c1c1c;
-      line-height: 1.6;
-    }
-
-    header {
-      padding: 24px 40px;
-      border-bottom: 1px solid #ddd;
-      background: white;
-    }
-
-    header a {
-      color: inherit;
-      text-decoration: none;
-      font-size: 1.3rem;
-      font-weight: 700;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 80px 24px;
-      text-align: center;
-    }
-
-    h1 {
-      font-size: 3.5rem;
-      margin: 0 0 16px;
-      letter-spacing: -0.04em;
-    }
-
-    .tagline {
-      font-size: 1.3rem;
-      color: #666;
-      max-width: 600px;
-      margin: 0 auto 48px;
-    }
-
-    .links {
-      display: flex;
-      justify-content: center;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-
-    .links a {
-      padding: 12px 20px;
-      border-radius: 8px;
-      background: #1c1c1c;
-      color: white;
-      text-decoration: none;
-    }
-
-    .links a:hover {
-      opacity: 0.85;
-    }
-
-    footer {
-      text-align: center;
-      padding: 40px 24px;
-      color: #777;
-      font-size: 0.9rem;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <header>
-    <a href="index.html">Vectify</a>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Vectify</a>
+
+      <nav>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <h1>Vectify</h1>
 
-    <p class="tagline">
-      Professional surveying and floorplan tools,
-      designed for your mobile device.
-    </p>
+    <section class="hero">
+      <div class="container hero-content">
 
-    <div class="links">
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms &amp; Conditions</a>
-      <a href="support.html">Support</a>
-    </div>
+        <div class="hero-text">
+          <p class="eyebrow">Surveying made simpler</p>
+
+          <h1>Create accurate digital drawings wherever you work.</h1>
+
+          <p class="hero-description">
+            Vectify is a mobile surveying and drawing application designed
+            to help you measure spaces, create floor plans, add notes and
+            export your work directly from your device.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="support.html" class="button primary">
+              Get Support
+            </a>
+
+            <a href="privacy.html" class="button secondary">
+              Privacy Policy
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="features">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">Features</p>
+          <h2>Everything stays on your device.</h2>
+          <p>
+            Vectify is designed with a local-first approach. Your drawings,
+            jobs and associated data are stored locally on your device.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+
+          <article class="feature-card">
+            <div class="feature-icon">⌖</div>
+            <h3>Survey & Measure</h3>
+            <p>
+              Create digital surveys and measure spaces using your mobile
+              device.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">⌗</div>
+            <h3>Digital Floor Plans</h3>
+            <p>
+              Build and edit floor plans using vectors, points, lines and
+              measurements.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">↗</div>
+            <h3>Export Your Work</h3>
+            <p>
+              Export your drawings and survey information for use outside
+              of the application.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">◉</div>
+            <h3>Local Storage</h3>
+            <p>
+              Your project data is stored locally on your device rather
+              than being uploaded to a Vectify server.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <section class="privacy-highlight">
+      <div class="container">
+
+        <div class="highlight-card">
+
+          <div>
+            <p class="eyebrow">Privacy first</p>
+
+            <h2>Your data stays with you.</h2>
+
+            <p>
+              Vectify currently does not operate user accounts or a cloud
+              storage service. Survey data and drawings are stored locally
+              on your device.
+            </p>
+          </div>
+
+          <a href="privacy.html" class="button secondary">
+            Read Privacy Policy
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
   </main>
 
-  <footer>
-    &copy; 2026 Vectify. All rights reserved.
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+
+      <div>
+        <strong>Vectify</strong>
+        <p>Mobile surveying and drawing tools.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="support.html">Support</a>
+      </div>
+
+      <div class="copyright">
+        © 2026 Vectify. All rights reserved.
+      </div>
+
+    </div>
   </footer>
 
 </body>
