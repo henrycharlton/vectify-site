@@ -172,6 +172,7 @@ h3 {
 
 .button.secondary {
   background: white;
+  color: #111827;
   border: 1px solid var(--border);
 }
 
