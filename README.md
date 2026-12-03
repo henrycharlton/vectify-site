@@ -16,9 +16,14 @@ The website provides:
 ## Pages
 
 - [Home](index.html)
+- [Tutorial](tutorial.html)
 - [Privacy Policy](privacy.html)
 - [Terms of Use](terms.html)
 - [Support](support.html)
+
+## Tutorial video
+
+Add your video to the repository at `videos/vectify-tutorial.mov` and publish the change to GitHub Pages. The tutorial page will show the video automatically when it is available. Until then, it displays a coming soon message.
 
 ## Hosting
 
